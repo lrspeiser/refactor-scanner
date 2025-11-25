@@ -1,0 +1,24 @@
+{
+  "name": "refactor-scanner",
+  "version": "1.0.0",
+  "description": "Scan codebases for duplicates, dead code, and refactoring opportunities",
+  "main": "dist/index.js",
+  "bin": {
+    "refactor-scan": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "scan": "node dist/index.js"
+  },
+  "keywords": ["refactoring", "code-analysis", "duplicates"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
